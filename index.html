@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Фенрир</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="snowflakes-area" id="snowflakesArea"></div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="src/img/logo/moon_logo.png" alt="Fenrir Logo" class="logo-img">
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-link active">Главная</a>
+                <a href="#" class="nav-link" id="products-tab">Продукты</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggleBtn" aria-label="Сменить тему">
+                <img src="src/img/ui/dark-mode-symbolic.svg" alt="theme switch" class="theme-icon">
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="cards-vertical">
+            <div class="glass-card">
+                <h2 class="card-title">О проекте</h2>
+                <p class="card-text">
+                    Фенрир (Fenrir, Fenrisulfr) — не зарегистрированная в качестве юридического лица российская открытая инициатива, 
+                    объединяющая участников, работающих в сфере машинного обучения, искусственного интеллекта и автоматизации решений для бизнеса и производства.
+                </p>
+            </div>
+
+            <div class="glass-card">
+                <h2 class="card-title">Ресурсы</h2>
+                <div class="resource-row">
+                    <span class="resource-text">Группа Вконтакте — vk.com/fenrir_business</span>
+                    <a href="https://vk.com/fenrir_business" target="_blank" rel="noopener noreferrer" class="chain-button">
+                        <img src="src/img/ui/chain-link-symbolic.svg" alt="ссылка" class="chain-icon">
+                    </a>
+                </div>
+                <div class="vk-icon-bottom">
+                    <img src="src/img/ui/vk-12_128x128.svg" alt="VK Group" class="vk-large-icon">
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <div class="card-header-icons">
+                    <img src="src/img/ui/Git-Icon-Black.svg" alt="Git" class="header-icon">
+                    <img src="src/img/ui/shield-full-symbolic.svg" alt="Shield" class="header-icon">
+                </div>
+                <h2 class="card-title">Защита и открытость</h2>
+                <p class="card-text">
+                    Проект вносит вклад в опенсорс-сообщество: значительная часть кода открыта для аудита. 
+                    Ваши данные надёжно шифруются end-to-end и не передаются третьим лицам. 
+                </p>
+                <div class="gitverse-row">
+                    <span class="gitverse-text">Gitverse — gitverse.ru/fenrisulfr</span>
+                    <a href="https://gitverse.ru/fenrisulfr" target="_blank" rel="noopener noreferrer" class="chain-button">
+                        <img src="src/img/ui/chain-link-symbolic.svg" alt="ссылка" class="chain-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="bottom-space"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
